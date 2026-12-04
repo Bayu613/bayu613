@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="535" viewBox="0 0 520 535">
+  <rect width="520" height="535" rx="9" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <g font-family="&#39;Cascadia Code&#39;, &#39;Fira Code&#39;, &#39;JetBrains Mono&#39;, &#39;Geist Mono&#39;, Consolas, monospace" font-size="11.5" xml:space="preserve">
+
+    <text x="16" y="23" fill="#c9d1d9">bayu@bayuardi ~ -------------------------------------------------</text>
+
+    <text x="16" y="40"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Name:</tspan><tspan fill="#484f58"> ...................................... </tspan></text>
+    <text x="504" y="40" text-anchor="end" fill="#e6edf3">Bayu Ardi Setyawan Putra</text>
+
+    <text x="16" y="57"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">OS:</tspan><tspan fill="#484f58"> ............................................ </tspan></text>
+    <text x="504" y="57" text-anchor="end" fill="#e6edf3">Windows 11, Linux</text>
+
+    <text x="16" y="74"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Host:</tspan><tspan fill="#484f58"> ......................................... </tspan></text>
+    <text x="504" y="74" text-anchor="end" fill="#e6edf3">Axioo MyBook Z10 Metal</text>
+
+    <text x="16" y="91"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">GPU:</tspan><tspan fill="#484f58"> ......................................... </tspan></text>
+    <text x="504" y="91" text-anchor="end" fill="#e6edf3">Intel Iris Xe Graphics</text>
+
+    <text x="16" y="108"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Kernel:</tspan><tspan fill="#484f58"> ....................................... </tspan></text>
+    <text x="504" y="108" text-anchor="end" fill="#e6edf3">Web &amp; Desktop Developer</text>
+
+    <text x="16" y="135"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Languages:</tspan><tspan fill="#484f58"> ................................... </tspan></text>
+    <text x="504" y="135" text-anchor="end" fill="#e6edf3">PHP, JavaScript, C#</text>
+
+    <text x="16" y="152"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Stack:</tspan><tspan fill="#484f58"> ............................ </tspan></text>
+    <text x="504" y="152" text-anchor="end" fill="#e6edf3">Laravel, CI3, React, Next JS</text>
+
+    <text x="16" y="169"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Tools:</tspan><tspan fill="#484f58"> ...................... </tspan></text>
+    <text x="504" y="169" text-anchor="end" fill="#e6edf3">Tailwind CSS, Framer Motion, Figma</text>
+
+    <text x="16" y="196" fill="#c9d1d9">- Contact -------------------------------------------------------</text>
+
+    <text x="16" y="213"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Phone:</tspan><tspan fill="#484f58"> ............................................... </tspan></text>
+    <text x="504" y="213" text-anchor="end" fill="#e6edf3">+62-851-1996-7814</text>
+
+    <text x="16" y="230"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Email:</tspan><tspan fill="#484f58"> ......................................... </tspan></text>
+    <text x="504" y="230" text-anchor="end" fill="#e6edf3">bayuardi835@gmail.com</text>
+
+    <text x="16" y="247"><tspan fill="#484f58">. </tspan><tspan fill="#e09f58">Website:</tspan><tspan fill="#484f58"> ....................................... </tspan></text>
+    <text x="504" y="247" text-anchor="end" fill="#e6edf3">https://bayuardi.web.id</text>
+
+    <text x="16" y="264"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">GitHub:</tspan><tspan fill="#484f58"> .................................. </tspan></text>
+    <text x="504" y="264" text-anchor="end" fill="#e6edf3">https://github.com/Bayu613</text>
+
+    <text x="16" y="291" fill="#c9d1d9">- GitHub Stats --------------------------------------------------</text>
+
+    <text x="16" y="308"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Repos &amp; Stars:</tspan><tspan fill="#484f58"> ....................................... </tspan></text>
+    <text x="504" y="308" text-anchor="end" fill="#e6edf3">{{REPOS}} Repos | {{STARS}} Stars</text>
+
+    <text x="16" y="325"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Commits:</tspan><tspan fill="#484f58"> ........................ </tspan></text>
+    <text x="504" y="325" text-anchor="end" fill="#e6edf3">{{COMMITS}} ({{RELEASES}} Releases | {{SIZE_MB}} MB)</text>
+
+    <text x="16" y="342"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Lines of Code:</tspan><tspan fill="#484f58"> ........................... </tspan></text>
+    <text x="504" y="342" text-anchor="end"><tspan fill="#e6edf3">{{NET}} (</tspan><tspan fill="#3fb950">{{ADDED}}++</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#f85149">{{REMOVED}}--</tspan><tspan fill="#e6edf3">)</tspan></text>
+
+    <text x="16" y="366" fill="#c9d1d9">- Telemetry (2x2) -----------------------------------------------</text>
+
+    <g transform="translate(16, 376)">
+
+      
+      <rect x="0" y="0" width="238" height="64" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+      <text x="10" y="15" font-size="10" fill="#8b949e">Total Commit</text>
+      <text x="228" y="15" font-size="10" text-anchor="end" fill="#58a6ff">{{COMMITS}}</text>
+      <line x1="10" y1="53" x2="228" y2="53" stroke="#21262d" stroke-width="1" />
+      <g id="commit-lollipops">{{COMMIT_LOLLIPOPS}}</g>
+
+      
+      <rect x="250" y="0" width="238" height="64" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+      <text x="260" y="15" font-size="10" fill="#8b949e">Line of Code</text>
+      <text x="478" y="15" font-size="10" text-anchor="end" fill="#e6edf3">{{NET}}</text>
+
+      <text x="260" y="29" font-size="9" fill="#3fb950">++ {{ADD_K}}</text>
+      <text x="478" y="29" font-size="9" text-anchor="end" fill="#f85149">-- {{DEL_K}}</text>
+
+      <rect x="260" y="34" width="218" height="7" rx="3.5" fill="#21262d" />
+      <rect x="260" y="34" width="{{ADD_BAR_W}}" height="7" rx="3.5" fill="#3fb950" />
+      <rect x="{{DEL_BAR_X}}" y="34" width="{{DEL_BAR_W}}" height="7" rx="3.5" fill="#f85149" />
+
+      <text x="260" y="54" font-size="9" fill="#8b949e">Add {{ADD_PCT}}%</text>
+      <text x="478" y="54" font-size="9" text-anchor="end" fill="#8b949e">Del {{DEL_PCT}}%</text>
+
+      
+      <rect x="0" y="74" width="238" height="64" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+      <text x="10" y="89" font-size="10" fill="#8b949e">Streak</text>
+      <text x="228" y="89" font-size="10" text-anchor="end" fill="#e09f5a">{{STREAK_DAYS}}d active</text>
+
+      <g id="streak-pills">{{STREAK_PILLS}}</g>
+
+      <text x="10" y="128" font-size="9" fill="#39d353">Now: {{STREAK_DAYS}}d</text>
+      <text x="228" y="128" font-size="9" text-anchor="end" fill="#8b949e">Best: {{BEST_STREAK}}d</text>
+
+      
+      <rect x="250" y="74" width="238" height="64" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+      <text x="260" y="89" font-size="10" fill="#8b949e">Stack</text>
+      <text x="478" y="89" font-size="10" text-anchor="end" fill="#bc8cff">{{TOP_STACK}}</text>
+
+      <circle cx="284" cy="112" r="14" fill="none" stroke="#21262d" stroke-width="4" />
+      <circle cx="284" cy="112" r="14" fill="none" stroke="#bc8cff" stroke-width="4" stroke-dasharray="{{STACK_DASH}} 88" stroke-linecap="round" transform="rotate(-90 284 112)" />
+      <text x="284" y="115" font-size="8" text-anchor="middle" fill="#e6edf3">{{L1_PCT}}%</text>
+
+      <text x="308" y="104" font-size="9" fill="#e09f5a">{{L1_NAME}} · {{L1_PCT}}%</text>
+      <text x="308" y="116" font-size="9" fill="#58a6ff">{{L2_NAME}} · {{L2_PCT}}%</text>
+      <text x="308" y="128" font-size="9" fill="#bc8cff">{{L3_NAME}} · {{L3_PCT}}%</text>
+
+    </g>
+
+  </g>
+</svg>
