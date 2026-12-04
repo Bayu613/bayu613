@@ -38,7 +38,7 @@
 </pre>
     </td>
     <td valign="top" width="100%">
-      <img src="./neofetch.svg" />
+     <img src="https://raw.githubusercontent.com/Bayu613/bayu613/main/neofetch.svg" alt="neofetch" />
     </td>
   </tr>
 </table>
