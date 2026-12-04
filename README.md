@@ -1,7 +1,6 @@
 
 
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" />
-<pre>
 
 <table>
   <tr>
