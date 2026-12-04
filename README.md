@@ -1,5 +1,5 @@
-<img align="right" src="https://visitor badge.laobi.icu/badge?page_id=bayu613.bayu613" />
-                                                  
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" />
+
 <table>
   <tr>
     <td valign="top">
@@ -40,6 +40,7 @@
     <td valign="top">
 <pre>
 bayu@bayuardi ~ -------------------------------------
+. Name: .......... Bayu Ardi Setyawan Putra
 . OS: ............ Windows 11, Linux
 . Host: .......... Axioo MyBook Z10 Metal
 . GPU: ........... Intel Iris Xe Graphics
@@ -47,28 +48,19 @@ bayu@bayuardi ~ -------------------------------------
 
 . Languages: ..... PHP, JavaScript, C#
 . Stack: ......... Laravel, CI3, React, Next JS
-. Tools: ...... Tailwind CSS, Framer Motion, Figma
+. Tools: ......... Tailwind CSS, Framer Motion, Figma
 
 . Contact -------- +62-851-1996-7814
-. Email: ......... bayuardi835@gmail.com    
+. Email: ......... bayuardi835@gmail.com
 . Website: ....... https://bayuardi.web.id
 . GitHub: ........ https://github.com/Bayu613
-
 </pre>
     </td>
   </tr>
 </table>
-                                                  
-                                                  
 
-<!-- <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Bayu+Ardi+Setyawan+Putra!;" />
-</h1>  -->
+<h3 align="center">I'm a Student from Indonesia</h3>
 
-<h3 align="center">I'm Student form Indonesia</h3>
-
-
-
-![snake gif](https://github.com/bayu613/bayu613/blob/output/github-snake-dark.svg)
-
-
+<p align="center">
+  <img src="https://github.com/bayu613/bayu613/blob/output/github-snake-dark.svg" alt="snake gif" />
+</p>
