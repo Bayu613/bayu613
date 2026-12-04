@@ -136,7 +136,7 @@ for (let i = 0; i < pillTotal; i++) {
 
 const fmtK = (n) => (n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
 
-let svg = fs.readFileSync("neofetch.template.svg", "utf8");
+let svg = fs.readFileSync("neofetch.svg", "utf8");
 const replacements = {
   "{{REPOS}}": String(repoCount),
   "{{STARS}}": String(starCount),
