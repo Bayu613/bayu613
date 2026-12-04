@@ -39,7 +39,7 @@
 ××××××××××××××××-----------------------××××××××÷÷÷÷÷÷
 </pre>
     </td>
-    <td valign="top">
+    <td valign="top" width="100%">
       <img src="./neofetch.svg?v=10" alt="Bayu Ardi Setyawan Putra Profile Stats" />
     </td>
   </tr>
