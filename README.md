@@ -38,10 +38,11 @@
 ××××××××××××××-------------------×××××××÷÷÷÷÷÷
 ×××××××××××××-------------------×××××××÷÷÷÷÷÷÷
 </pre>
-
- <p align="center">
-  <img src="./neofetch.svg" alt="Bayu Ardi Setyawan Putra Profile Stats" />
-</p>
+    </td>
+    <td valign="top">
+      <img src="./neofetch.svg" alt="Bayu Ardi Setyawan Putra Profile Stats" />
+    </td>
+  </tr>
 </table>
 
 <h3 align="center">I'm a Student from Indonesia</h3>
