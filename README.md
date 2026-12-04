@@ -40,32 +40,20 @@
     <td valign="top">
 <pre>
 bayu@bayuardi ~ -------------------------------------
-. OS: ............ Windows 10, Linux
-. Uptime: ........ 2023 - 2026 (SMKN 2 RPL)
+. OS: ............ Windows 11, Linux
 . Host: .......... Axioo MyBook Z10 Metal
 . GPU: ........... Intel Iris Xe Graphics
 . Kernel: ........ Web & Desktop Developer
-. IDE: ........... VS Code, Visual Studio 2026
-. Alias: ......... Bayu613 / sunardex
 
-. Stack.Web: ..... PHP, Laravel, CI3, React, JS
-. Stack.App: ..... C# (.NET), MySQL, PostgreSQL
-. UI.Tools: ...... Tailwind CSS, Framer Motion, Figma
+. Languages: ..... PHP, JavaScript, C#
+. Stack: ......... Laravel, CI3, React, Next JS
+. Tools: ...... Tailwind CSS, Framer Motion, Figma
 
-. Certs: ......... SKP RPL (2025)
-. Awards: ........ Juara 3 LKS Web Kab. (2024)
-. Exp: ........... CV Cipta Solutindo, Expressa IT
-
-. Contact ---------------------------------------------
-. Email: ......... [email kamu]
+. Contact -------- +62-851-1996-7814
+. Email: ......... bayuardi835@gmail.com    
 . Website: ....... https://bayuardi.web.id
-. Discord: ....... sunardex
 . GitHub: ........ https://github.com/Bayu613
 
-. GitHub Stats ----------------------------------------
-. Repos: ......... [XX] (Contributed: [XX]) | Stars: [XX]
-. Commits: ....... [X,XXX] | Followers: [XX]
-. Lines of Code: . [XX,XXX] ([XX,XXX]++, [X,XXX]--)
 </pre>
     </td>
   </tr>
