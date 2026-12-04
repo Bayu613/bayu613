@@ -40,9 +40,9 @@
       <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/neofetch.svg" width="420" alt="neofetch" />
       <p>
         <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" width="420" />
+      <img src=" https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="420" />
     </p>
     <p>
-      <img src=" https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="420" />
     </p>
     </td>
   </tr>
