@@ -2,9 +2,12 @@ import fs from "node:fs";
 import { execSync } from "node:child_process";
 
 const USER = "Bayu613";
+const headers = process.env.GH_TOKEN
+  ? { Authorization: `Bearer ${process.env.GH_TOKEN}` }
+  : {};
 
 // 1. GitHub API: repos, stars, releases, size, languages
-const reposRes = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100`);
+const reposRes = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100`, { headers });
 const reposJson = await reposRes.json();
 const repos = Array.isArray(reposJson) ? reposJson.filter((r) => !r.fork) : [];
 
@@ -15,7 +18,7 @@ const totalSizeMb = ((repos.reduce((sum, r) => sum + (r.size || 0), 0)) / 1024).
 let releaseCount = 0;
 for (const r of repos) {
   try {
-    const relRes = await fetch(`https://api.github.com/repos/${USER}/${r.name}/releases?per_page=100`);
+    const relRes = await fetch(`https://api.github.com/repos/${USER}/${r.name}/releases?per_page=100`, { headers });
     const rels = await relRes.json();
     if (Array.isArray(rels)) releaseCount += rels.length;
   } catch {
@@ -124,7 +127,7 @@ for (let i = 0; i < stemCount; i++) {
 // 5. Build Streak Pills (12 segments)
 const pills = [];
 const pillTotal = 12;
-const activePills = Math.min(pillTotal, Math.max(currentStreak > 0 ? 1 : 0, Math.min(pillTotal, currentStreak)));
+const activePills = Math.min(pillTotal, Math.max(currentStreak > 0 ? 1 : 0, currentStreak));
 for (let i = 0; i < pillTotal; i++) {
   const x = 10 + i * 18.5;
   const fill = i < activePills ? "#e09f5a" : "#21262d";
@@ -133,7 +136,7 @@ for (let i = 0; i < pillTotal; i++) {
 
 const fmtK = (n) => (n >= 1000 ? `${(n / 1000).toFixed(1)}k` : String(n));
 
-let svg = fs.readFileSync("neofetch.svg", "utf8");
+let svg = fs.readFileSync("neofetch.template.svg", "utf8");
 const replacements = {
   "{{REPOS}}": String(repoCount),
   "{{STARS}}": String(starCount),
@@ -167,5 +170,3 @@ const replacements = {
 for (const [k, v] of Object.entries(replacements)) {
   svg = svg.replaceAll(k, v);
 }
-
-fs.writeFileSync("neofetch.svg", svg);
