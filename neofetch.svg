@@ -53,7 +53,7 @@
     <text x="16" y="342"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Lines of Code:</tspan><tspan fill="#484f58"> ........................... </tspan></text>
     <text x="504" y="342" text-anchor="end"><tspan fill="#e6edf3">+28,450 (</tspan><tspan fill="#3fb950">36,120++</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#f85149">7,670--</tspan><tspan fill="#e6edf3">)</tspan></text>
 
-    <text x="16" y="366" fill="#c9d1d9">- Telemetry (2x2) -----------------------------------------------</text>
+    <!-- <text x="16" y="366" fill="#c9d1d9">- Telemetry (2x2) -----------------------------------------------</text>
 
     <g transform="translate(16, 376)">
 
@@ -144,7 +144,7 @@
       <text x="308" y="116" font-size="9" fill="#58a6ff">JS · 34%</text>
       <text x="308" y="128" font-size="9" fill="#bc8cff">C# · 20%</text>
 
-    </g>
+    </g> -->
 
   </g>
 </svg>
