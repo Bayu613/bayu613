@@ -1,4 +1,4 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" />
+<!-- <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" /> -->
 <table>
   <tr>
     <td valign="top">
