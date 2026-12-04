@@ -50,7 +50,7 @@
     <text x="20" y="384"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Commits:</tspan><tspan fill="#484f58"> ............................................ </tspan></text>
     <text x="620" y="384" text-anchor="end" fill="#e6edf3">3,460 (12 Releases | 670 MB)</text>
 
-    <text x="20" y="404"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Lines of Code:</tspan><tspan fill="#484f58">  </tspan></text>
+    <text x="20" y="404"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Lines of Code:</tspan><tspan fill="#484f58"> ............................................  </tspan></text>
     <text x="620" y="404" text-anchor="end"><tspan fill="#e6edf3">446,276 (</tspan><tspan fill="#3fb950">523,178++</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#f85149">76,902--</tspan><tspan fill="#e6edf3">)</tspan></text>
 
   </g>
