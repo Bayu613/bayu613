@@ -20,7 +20,7 @@
     <text x="620" y="128" text-anchor="end" fill="#e6edf3">Web &amp; Desktop Developer</text>
 
     <text x="20" y="160"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Languages:</tspan><tspan fill="#484f58"> .............................................. </tspan></text>
-    <text x="620" y="160" text-anchor="end" fill="#e6edf3">PHP, JavaScript, C# (16 total)</text>
+    <text x="620" y="160" text-anchor="end" fill="#e6edf3">PHP, JavaScript, C#</text>
 
     <text x="20" y="180"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Stack:</tspan><tspan fill="#484f58"> ............................................... </tspan></text>
     <text x="620" y="180" text-anchor="end" fill="#e6edf3">Laravel, CI3, React, Next JS</text>
