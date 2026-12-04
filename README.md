@@ -38,7 +38,9 @@
     </td>
     <td valign="top" width="100%">
      <img src="https://raw.githubusercontent.com/Bayu613/bayu613/main/neofetch.svg" alt="neofetch" />
-      ![](https://streak-stats.demolab.com/?user=bayu613&theme=dark&hide_border=false)
+      <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Bayu613&theme=dark&hide_border=false" alt="GitHub Streak" />
+</p>
     </td>
   </tr>
 </table>
