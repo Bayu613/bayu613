@@ -40,7 +40,7 @@
 </pre>
     </td>
     <td valign="top">
-      <img src="./neofetch.svg" alt="Bayu Ardi Setyawan Putra Profile Stats" />
+      <img src="./neofetch.svg?v=10" alt="Bayu Ardi Setyawan Putra Profile Stats" />
     </td>
   </tr>
 </table>
