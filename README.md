@@ -1,6 +1,7 @@
 
 
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" />
+<pre>
 
 <table>
   <tr>
@@ -38,6 +39,9 @@
 ××××××××××××××-------------------×××××××÷÷÷÷÷÷
 ×××××××××××××-------------------×××××××÷÷÷÷÷÷÷
 </pre>
+<p align="center">
+  <img src="./neofetch.svg" alt="Bayu Ardi Setyawan Putra Profile Stats" />
+</p>
     </td>
     <td valign="top">
 <pre>
