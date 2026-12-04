@@ -51,3 +51,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/bayu613/bayu613/output/github-snake-dark.svg" alt="snake gif" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/signal-grid?username=bayu613&mode=light&v=2026-11-11&pv=lHgodbLeT7HVnAzg" />
+  <img src="https://www.gitskins.com/api/section/signal-grid?username=bayu613&mode=dark&v=2026-11-11&pv=lHgodbLeT7HVnAzg" width="100%" alt="A ship flying my contribution grid" />
+</picture>
