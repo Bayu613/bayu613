@@ -2,7 +2,7 @@
   <rect width="640" height="430" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
   <g font-family="&#39;Cascadia Code&#39;, &#39;Fira Code&#39;, &#39;JetBrains Mono&#39;, &#39;Geist Mono&#39;, Consolas, monospace" font-size="13.5" xml:space="preserve">
 
-    <text x="20" y="28" fill="#c9d1d9">bayu@bayuardi ~ -------------------------------------------------------</text>
+    <text x="20" y="28" fill="#c9d1d9">bayu@bayuardi ~ ----------------------------------------------------------</text>
 
     <text x="20" y="48"><tspan fill="#484f58">. </tspan><tspan fill="#e09f5a">Name:</tspan><tspan fill="#484f58"> ..................................................... </tspan></text>
     <text x="620" y="48" text-anchor="end" fill="#e6edf3">Bayu Ardi Setyawan Putra</text>
