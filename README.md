@@ -1,6 +1,6 @@
 <!-- <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" /> -->
   <p>
-        <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="820" />
+        <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="800" />
       </p>
       <br>
 <table>
