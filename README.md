@@ -1,5 +1,3 @@
-
-
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=bayu613.bayu613" />
 
 <table>
@@ -39,8 +37,8 @@
 ××××××××××××××××-----------------------××××××××÷÷÷÷÷÷
 </pre>
     </td>
-    <td valign="top" width="120%">
-      <img src="./neofetch.svg?v=10" alt="Bayu Ardi Setyawan Putra Profile Stats" />
+    <td valign="top" width="100%">
+      <img src="./neofetch.svg?v=11" alt="Bayu Ardi Setyawan Putra Profile Stats" />
     </td>
   </tr>
 </table>
@@ -48,5 +46,5 @@
 <h3 align="center">I'm a Student from Indonesia</h3>
 
 <p align="center">
-  <img src="https://github.com/bayu613/bayu613/blob/output/github-snake-dark.svg" alt="snake gif" />
+  <img src="https://raw.githubusercontent.com/bayu613/bayu613/output/github-snake-dark.svg" alt="snake gif" />
 </p>
