@@ -39,7 +39,7 @@
     </td>
     <td valign="top" width="100%">
      <img src="https://raw.githubusercontent.com/Bayu613/bayu613/main/neofetch.svg" alt="neofetch" />
-      (https://streak-stats.demolab.com/?user=bayu613&theme=dark&hide_border=false)
+      ![](https://streak-stats.demolab.com/?user=bayu613&theme=dark&hide_border=false)
     </td>
   </tr>
 </table>
