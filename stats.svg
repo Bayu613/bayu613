@@ -1,84 +1,77 @@
-<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="bar-clip">
-      <rect x="0" y="0" width="360" height="8" rx="4" />
-    </clipPath>
-  </defs>
+<svg width="860" height="218" viewBox="0 0 860 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sharp-edged neofetch-aligned frame -->
+  <rect x="0.5" y="0.5" width="859" height="217" fill="#090d13" stroke="#1b222c" />
 
-  <!-- Main Container -->
-  <rect x="0.5" y="0.5" width="839" height="209" rx="10" fill="#0a0a0a" stroke="#1e293b" />
-
-  <!-- Divider -->
-  <line x1="410" y1="24" x2="410" y2="186" stroke="#1e293b" stroke-width="1" />
-
-  <!-- LEFT PANEL: TELEMETRY -->
-  <text x="28" y="38" fill="#38bdf8" font-size="13" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" letter-spacing="0.5">
-    // GITHUB_TELEMETRY
+  <!-- Top header bar -->
+  <rect x="0.5" y="0.5" width="859" height="28" fill="#0d131c" stroke="#1b222c" />
+  <text x="16" y="20" fill="#10b981" font-size="11.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    Bayu613@github
   </text>
-  <text x="382" y="38" fill="#10b981" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    @Bayu613
+  <text x="844" y="20" fill="#64748b" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    telemetry.sys
   </text>
 
-  <!-- Metric Rows -->
-  <g transform="translate(28, 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-    <text x="0" y="0" fill="#94a3b8">Commits (Year)</text>
-    <text x="354" y="0" fill="#f8fafc" font-weight="bold" text-anchor="end">3,246</text>
+  <!-- Center divider -->
+  <line x1="424" y1="40" x2="424" y2="202" stroke="#1b222c" />
 
-    <text x="0" y="28" fill="#94a3b8">Public Repositories</text>
-    <text x="354" y="28" fill="#f8fafc" font-weight="bold" text-anchor="end">30</text>
+  <!-- LEFT: TELEMETRY & LINES OF CODE -->
+  <text x="16" y="54" fill="#38bdf8" font-size="12" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    // TELEMETRY
+  </text>
 
-    <text x="0" y="56" fill="#94a3b8">Total Stars Earned</text>
-    <text x="354" y="56" fill="#10b981" font-weight="bold" text-anchor="end">21</text>
+  <g transform="translate(16, 78)" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="0" y="0" fill="#cbd5e1"> Commits (Year) ······················ 3,248</text>
+    <text x="0" y="22" fill="#cbd5e1"> Repos & Stars ········· 30 Repos · 21 Stars</text>
+    <text x="0" y="44" fill="#cbd5e1"> PRs & Issues ···························· 3</text>
 
-    <text x="0" y="84" fill="#94a3b8">Pull Requests &amp; Issues</text>
-    <text x="354" y="84" fill="#38bdf8" font-weight="bold" text-anchor="end">3</text>
+    <!-- Lines of Code row -->
+    <text x="0" y="72" fill="#94a3b8"> Lines of Code </text>
+    <text x="394" y="72" fill="#e2e8f0" font-weight="bold" text-anchor="end">+0</text>
+    <text x="394" y="90" font-size="11" text-anchor="end">
+      <tspan fill="#10b981">0++</tspan><tspan fill="#64748b">, </tspan><tspan fill="#f87171">0--</tspan>
+    </text>
   </g>
 
-  <!-- RIGHT PANEL: LANGUAGE DISTRIBUTION -->
-  <text x="440" y="38" fill="#38bdf8" font-size="13" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" letter-spacing="0.5">
-    // TOP_LANGUAGES
+  <!-- RIGHT: LANGUAGES -->
+  <text x="442" y="54" fill="#38bdf8" font-size="12" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    // LANGUAGES
   </text>
 
-  <!-- Stacked Bar -->
-  <g transform="translate(440, 58)" clip-path="url(#bar-clip)">
-    <rect x="0" y="0" width="360" height="8" fill="#1e293b" />
-    <rect x="0.00" y="0" width="141.22" height="8" fill="#E34F26" />
-      <rect x="141.22" y="0" width="102.90" height="8" fill="#777BB4" />
-      <rect x="244.12" y="0" width="49.50" height="8" fill="#1572B6" />
-      <rect x="293.62" y="0" width="39.59" height="8" fill="#c6538c" />
-      <rect x="333.22" y="0" width="26.78" height="8" fill="#F7DF1E" />
+  <g transform="translate(442, 66)">
+    <rect x="0.00" y="0" width="145.14" height="6" fill="#e34f26" />
+      <rect x="145.14" y="0" width="105.75" height="6" fill="#777bb4" />
+      <rect x="250.90" y="0" width="50.88" height="6" fill="#38bdf8" />
+      <rect x="301.78" y="0" width="40.69" height="6" fill="#c6538c" />
+      <rect x="342.47" y="0" width="27.53" height="6" fill="#facc15" />
   </g>
 
-  <!-- Language Legends -->
   
-      <g transform="translate(440, 92)">
-        <circle cx="5" cy="-4" r="4.5" fill="#E34F26" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">HTML</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">39.2%</text>
+      <g transform="translate(442, 92)">
+        <rect x="0" y="-9" width="8" height="8" fill="#e34f26" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> HTML ······························· 39.2%</text>
       </g>
-      <g transform="translate(625, 92)">
-        <circle cx="5" cy="-4" r="4.5" fill="#777BB4" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PHP</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">28.6%</text>
+      <g transform="translate(442, 113)">
+        <rect x="0" y="-9" width="8" height="8" fill="#777bb4" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> PHP ································ 28.6%</text>
       </g>
-      <g transform="translate(440, 120)">
-        <circle cx="5" cy="-4" r="4.5" fill="#1572B6" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">CSS</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">13.8%</text>
+      <g transform="translate(442, 134)">
+        <rect x="0" y="-9" width="8" height="8" fill="#38bdf8" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> CSS ································ 13.8%</text>
       </g>
-      <g transform="translate(625, 120)">
-        <circle cx="5" cy="-4" r="4.5" fill="#c6538c" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SCSS</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">11.0%</text>
+      <g transform="translate(442, 155)">
+        <rect x="0" y="-9" width="8" height="8" fill="#c6538c" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> SCSS ······························· 11.0%</text>
       </g>
-      <g transform="translate(440, 148)">
-        <circle cx="5" cy="-4" r="4.5" fill="#F7DF1E" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">JavaScript</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.4%</text>
+      <g transform="translate(442, 176)">
+        <rect x="0" y="-9" width="8" height="8" fill="#facc15" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> JavaScript ·························· 7.4%</text>
       </g>
 
-  <!-- Footer Timestamp -->
-  <text x="812" y="190" fill="#475569" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    AUTO-GENERATED · 2026-12-05
+  <!-- Bottom subtle status -->
+  <text x="16" y="206" fill="#475569" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    sampled: recent commits across public repos
+  </text>
+  <text x="844" y="206" fill="#475569" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    2026-12-05
   </text>
 </svg>
