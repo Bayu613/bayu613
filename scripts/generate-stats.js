@@ -10,33 +10,54 @@ if (!TOKEN) {
 }
 
 const LANG_COLORS = {
-  PHP: '#777BB4',
-  JavaScript: '#F7DF1E',
-  TypeScript: '#3178C6',
-  HTML: '#E34F26',
-  CSS: '#1572B6',
-  'C#': '#239120',
-  Python: '#3776AB',
-  Go: '#00ADD8',
-  Blade: '#F7523F',
-  Vue: '#4FC08D',
-  Shell: '#89E051',
+  HTML: '#e34f26',
+  PHP: '#777bb4',
+  CSS: '#38bdf8',
+  SCSS: '#c6538c',
+  JavaScript: '#facc15',
+  TypeScript: '#38bdf8',
+  'C#': '#10b981',
+  Python: '#38bdf8',
+  Go: '#22d3ee',
+  Blade: '#f87171',
+  Vue: '#10b981',
 };
+
+function dotLine(label, value, totalWidth = 44) {
+  const cleanLabel = ` ${label} `;
+  const cleanValue = ` ${value}`;
+  const dotsCount = Math.max(3, totalWidth - cleanLabel.length - cleanValue.length);
+  return `${cleanLabel}${'·'.repeat(dotsCount)}${cleanValue}`;
+}
 
 async function fetchGitHubData() {
   const query = `
     query($login: String!) {
       user(login: $login) {
+        login
         contributionsCollection {
           totalCommitContributions
           restrictedContributionsCount
           totalPullRequestContributions
           totalIssueContributions
         }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: {field: PUSHED_AT, direction: DESC}) {
           totalCount
           nodes {
+            name
             stargazerCount
+            defaultBranchRef {
+              target {
+                ... on Commit {
+                  history(first: 50, author: { emails: [] }) {
+                    nodes {
+                      additions
+                      deletions
+                    }
+                  }
+                }
+              }
+            }
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
@@ -69,17 +90,26 @@ async function fetchGitHubData() {
 }
 
 function generateSVG(data) {
+  const login = data.login;
   const contrib = data.contributionsCollection;
-  const totalCommits = contrib.totalCommitContributions + contrib.restrictedContributionsCount;
-  const totalPRs = contrib.totalPullRequestContributions;
-  const totalIssues = contrib.totalIssueContributions;
+  const commitsYear = contrib.totalCommitContributions + contrib.restrictedContributionsCount;
+  const prsAndIssues = contrib.totalPullRequestContributions + contrib.totalIssueContributions;
   const totalRepos = data.repositories.totalCount;
 
   let totalStars = 0;
+  let totalAdditions = 0;
+  let totalDeletions = 0;
   const langMap = {};
 
   for (const repo of data.repositories.nodes) {
     totalStars += repo.stargazerCount;
+
+    const commitNodes = repo.defaultBranchRef?.target?.history?.nodes || [];
+    for (const c of commitNodes) {
+      totalAdditions += c.additions || 0;
+      totalDeletions += c.deletions || 0;
+    }
+
     for (const edge of repo.languages.edges) {
       const name = edge.node.name;
       const color = LANG_COLORS[name] || edge.node.color || '#38bdf8';
@@ -90,94 +120,98 @@ function generateSVG(data) {
     }
   }
 
+  const netLines = totalAdditions - totalDeletions;
+  const netFormatted = `${netLines >= 0 ? '+' : ''}${netLines.toLocaleString()}`;
+  const plusFormatted = `${totalAdditions.toLocaleString()}++`;
+  const minusFormatted = `${totalDeletions.toLocaleString()}--`;
+
   const sortedLangs = Object.entries(langMap)
     .sort((a, b) => b[1].size - a[1].size)
     .slice(0, 5);
 
   const totalLangSize = sortedLangs.reduce((acc, [, val]) => acc + val.size, 0) || 1;
 
-  // Generate stacked progress bar segments
+  // Stacked bar segments (sudut tajam, nyatu sama tema)
+  const barWidth = 370;
   let currentX = 0;
-  const barWidth = 360;
-  const barSegments = sortedLangs
-    .map(([name, info]) => {
-      const segmentWidth = (info.size / totalLangSize) * barWidth;
-      const rect = `<rect x="${currentX.toFixed(2)}" y="0" width="${segmentWidth.toFixed(2)}" height="8" fill="${info.color}" />`;
-      currentX += segmentWidth;
+  const segments = sortedLangs
+    .map(([, info]) => {
+      const w = (info.size / totalLangSize) * barWidth;
+      const rect = `<rect x="${currentX.toFixed(2)}" y="0" width="${w.toFixed(2)}" height="6" fill="${info.color}" />`;
+      currentX += w;
       return rect;
     })
     .join('\n      ');
 
-  // Generate language legend items
-  const langLegends = sortedLangs
-    .map(([name, info], index) => {
-      const pct = ((info.size / totalLangSize) * 100).toFixed(1);
-      const col = index % 2;
-      const row = Math.floor(index / 2);
-      const x = 440 + col * 185;
-      const y = 92 + row * 28;
+  // Language list bergaya neofetch
+  const langRows = sortedLangs
+    .map(([name, info], idx) => {
+      const pct = `${((info.size / totalLangSize) * 100).toFixed(1)}%`;
+      const y = 92 + idx * 21;
+      const rowText = dotLine(name, pct, 43);
       return `
-      <g transform="translate(${x}, ${y})">
-        <circle cx="5" cy="-4" r="4.5" fill="${info.color}" />
-        <text x="16" y="0" fill="#cbd5e1" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">${name}</text>
-        <text x="165" y="0" fill="#64748b" font-size="11.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">${pct}%</text>
+      <g transform="translate(442, ${y})">
+        <rect x="0" y="-9" width="8" height="8" fill="${info.color}" />
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">${rowText}</text>
       </g>`;
     })
     .join('');
 
-  return `<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="bar-clip">
-      <rect x="0" y="0" width="${barWidth}" height="8" rx="4" />
-    </clipPath>
-  </defs>
+  const row1 = dotLine('Commits (Year)', commitsYear.toLocaleString(), 44);
+  const row2 = dotLine('Repos & Stars', `${totalRepos} Repos · ${totalStars} Stars`, 44);
+  const row3 = dotLine('PRs & Issues', prsAndIssues.toLocaleString(), 44);
 
-  <!-- Main Container -->
-  <rect x="0.5" y="0.5" width="839" height="209" rx="10" fill="#0a0a0a" stroke="#1e293b" />
+  return `<svg width="860" height="218" viewBox="0 0 860 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sharp-edged neofetch-aligned frame -->
+  <rect x="0.5" y="0.5" width="859" height="217" fill="#090d13" stroke="#1b222c" />
 
-  <!-- Divider -->
-  <line x1="410" y1="24" x2="410" y2="186" stroke="#1e293b" stroke-width="1" />
-
-  <!-- LEFT PANEL: TELEMETRY -->
-  <text x="28" y="38" fill="#38bdf8" font-size="13" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" letter-spacing="0.5">
-    // GITHUB_TELEMETRY
+  <!-- Top header bar -->
+  <rect x="0.5" y="0.5" width="859" height="28" fill="#0d131c" stroke="#1b222c" />
+  <text x="16" y="20" fill="#10b981" font-size="11.5" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    ${login}@github
   </text>
-  <text x="382" y="38" fill="#10b981" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    @${USERNAME}
+  <text x="844" y="20" fill="#64748b" font-size="11" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    telemetry.sys
   </text>
 
-  <!-- Metric Rows -->
-  <g transform="translate(28, 72)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-    <text x="0" y="0" fill="#94a3b8">Commits (Year)</text>
-    <text x="354" y="0" fill="#f8fafc" font-weight="bold" text-anchor="end">${totalCommits.toLocaleString()}</text>
+  <!-- Center divider -->
+  <line x1="424" y1="40" x2="424" y2="202" stroke="#1b222c" />
 
-    <text x="0" y="28" fill="#94a3b8">Public Repositories</text>
-    <text x="354" y="28" fill="#f8fafc" font-weight="bold" text-anchor="end">${totalRepos}</text>
+  <!-- LEFT: TELEMETRY & LINES OF CODE -->
+  <text x="16" y="54" fill="#38bdf8" font-size="12" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    // TELEMETRY
+  </text>
 
-    <text x="0" y="56" fill="#94a3b8">Total Stars Earned</text>
-    <text x="354" y="56" fill="#10b981" font-weight="bold" text-anchor="end">${totalStars}</text>
+  <g transform="translate(16, 78)" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="0" y="0" fill="#cbd5e1">${row1}</text>
+    <text x="0" y="22" fill="#cbd5e1">${row2}</text>
+    <text x="0" y="44" fill="#cbd5e1">${row3}</text>
 
-    <text x="0" y="84" fill="#94a3b8">Pull Requests &amp; Issues</text>
-    <text x="354" y="84" fill="#38bdf8" font-weight="bold" text-anchor="end">${totalPRs + totalIssues}</text>
+    <!-- Lines of Code row -->
+    <text x="0" y="72" fill="#94a3b8"> Lines of Code </text>
+    <text x="394" y="72" fill="#e2e8f0" font-weight="bold" text-anchor="end">${netFormatted}</text>
+    <text x="394" y="90" font-size="11" text-anchor="end">
+      <tspan fill="#10b981">${plusFormatted}</tspan><tspan fill="#64748b">, </tspan><tspan fill="#f87171">${minusFormatted}</tspan>
+    </text>
   </g>
 
-  <!-- RIGHT PANEL: LANGUAGE DISTRIBUTION -->
-  <text x="440" y="38" fill="#38bdf8" font-size="13" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" letter-spacing="0.5">
-    // TOP_LANGUAGES
+  <!-- RIGHT: LANGUAGES -->
+  <text x="442" y="54" fill="#38bdf8" font-size="12" font-weight="bold" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    // LANGUAGES
   </text>
 
-  <!-- Stacked Bar -->
-  <g transform="translate(440, 58)" clip-path="url(#bar-clip)">
-    <rect x="0" y="0" width="${barWidth}" height="8" fill="#1e293b" />
-    ${barSegments}
+  <g transform="translate(442, 66)">
+    ${segments}
   </g>
 
-  <!-- Language Legends -->
-  ${langLegends}
+  ${langRows}
 
-  <!-- Footer Timestamp -->
-  <text x="812" y="190" fill="#475569" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    AUTO-GENERATED · ${new Date().toISOString().split('T')[0]}
+  <!-- Bottom subtle status -->
+  <text x="16" y="206" fill="#475569" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    sampled: recent commits across public repos
+  </text>
+  <text x="844" y="206" fill="#475569" font-size="10" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    ${new Date().toISOString().split('T')[0]}
   </text>
 </svg>`;
 }
