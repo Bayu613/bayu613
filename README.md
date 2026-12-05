@@ -52,15 +52,4 @@
   <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/stats.svg" width="100%" alt="Custom GitHub Stats" />
 </div> -->
 
-```text
-[ bayu613@workspace ] ~ $ inspect --profile
-──────────────────────────────────────────────────────────────
-  ROLE       Full-Stack Web · Desktop Tooling · Scraping
-  RUNTIME    PHP / Laravel · JS / React + Vite · C# · Python · Go
-  DATA       MySQL · PostgreSQL
-  BASE       Central Java, ID
-  NODE       bayuardi.web.id
-──────────────────────────────────────────────────────────────
-  STATE      Shipping client builds, refining tooling,
-             and testing low-level / automation experiments.
 
