@@ -1,10 +1,12 @@
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="720" />
+</div>
 
-  <p align="center">
-        <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="700" />
-      </p>
+<br>
+
 <table>
   <tr>
-    <td valign="top">
+    <td valign="top" width="38%">
 <pre>
 ÷÷××××××××××××××××--------------------×××××××××××××××
 ××××××××××××××××-------------------------××××××××××××
@@ -38,17 +40,23 @@
 ×××××××××××××××××-----------------------××××××××÷÷÷÷÷
 ××××××××××××××××-----------------------××××××××÷÷÷÷÷÷
 </pre>
-   </td>
-    <td valign="top" width="100%">
-      <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/neofetch.svg" width="420" alt="neofetch" />
-      <p>
-        <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" width="420" />
-      </p>
-      <br>
+    </td>
+    <td valign="top" width="62%">
+      <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/neofetch.svg" width="100%" alt="neofetch" />
+      <br><br>
+      <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" width="100%" />
     </td>
   </tr>
 </table>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bayu613/bayu613/output/github-snake-dark.svg" alt="snake gif" />
-</p>
 
+
+[ bayu613@workspace ] ~ $ inspect --profile
+──────────────────────────────────────────────────────────────
+  ROLE       Full-Stack Web · Desktop Tooling · Scraping
+  RUNTIME    PHP / Laravel · JS / React + Vite · C# · Python · Go
+  DATA       MySQL · PostgreSQL
+  BASE       Central Java, ID
+  NODE       bayuardi.web.id
+──────────────────────────────────────────────────────────────
+  STATE      Shipping client builds, refining tooling,
+             and testing low-level / automation experiments.
