@@ -49,7 +49,7 @@
   </tr>
 </table>
 
-
+```text
 [ bayu613@workspace ] ~ $ inspect --profile
 ──────────────────────────────────────────────────────────────
   ROLE       Full-Stack Web · Desktop Tooling · Scraping
