@@ -42,7 +42,7 @@
     <td valign="top" width="62%">
       <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/neofetch.svg" width="100%" alt="neofetch" />
       <br><br>
-      <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" width="100%" height="100" />
+      <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9f9c-a3ebcb3ede9e.gif" width="100%" height="150" />
     </td>
   </tr>
 </table>
