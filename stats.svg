@@ -20,7 +20,7 @@
   </text>
 
   <g transform="translate(16, 78)" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <text x="0" y="0" fill="#cbd5e1"> Commits (Year) ······················ 3,249</text>
+    <text x="0" y="0" fill="#cbd5e1"> Commits (Year) ······················ 3,266</text>
     <text x="0" y="22" fill="#cbd5e1"> Repos & Stars ········· 30 Repos · 21 Stars</text>
     <text x="0" y="44" fill="#cbd5e1"> PRs & Issues ···························· 3</text>
 
@@ -38,11 +38,11 @@
   </text>
 
   <g transform="translate(442, 66)">
-    <rect x="0.00" y="0" width="145.14" height="6" fill="#e34f26" />
-      <rect x="145.14" y="0" width="105.75" height="6" fill="#777bb4" />
-      <rect x="250.90" y="0" width="50.88" height="6" fill="#38bdf8" />
-      <rect x="301.78" y="0" width="40.69" height="6" fill="#c6538c" />
-      <rect x="342.47" y="0" width="27.53" height="6" fill="#facc15" />
+    <rect x="0.00" y="0" width="145.11" height="6" fill="#e34f26" />
+      <rect x="145.11" y="0" width="105.73" height="6" fill="#777bb4" />
+      <rect x="250.84" y="0" width="50.87" height="6" fill="#38bdf8" />
+      <rect x="301.70" y="0" width="40.68" height="6" fill="#c6538c" />
+      <rect x="342.39" y="0" width="27.61" height="6" fill="#facc15" />
   </g>
 
   
@@ -56,7 +56,7 @@
       </g>
       <g transform="translate(442, 134)">
         <rect x="0" y="-9" width="8" height="8" fill="#38bdf8" />
-        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> CSS ································ 13.8%</text>
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> CSS ································ 13.7%</text>
       </g>
       <g transform="translate(442, 155)">
         <rect x="0" y="-9" width="8" height="8" fill="#c6538c" />
@@ -64,7 +64,7 @@
       </g>
       <g transform="translate(442, 176)">
         <rect x="0" y="-9" width="8" height="8" fill="#facc15" />
-        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> JavaScript ·························· 7.4%</text>
+        <text x="14" y="0" fill="#94a3b8" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"> JavaScript ·························· 7.5%</text>
       </g>
 
   <!-- Bottom subtle status -->
