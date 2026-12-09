@@ -51,18 +51,7 @@
 </div>
 
 
-<p align="center">
-  <a href="https://github.com/Bayu613">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Bayu613&cache_seconds=7200&layout=compact&theme=highcontrast&border_radius=10" alt="Bayu613's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Bayu613&theme=highcontrast&hide_border=true&cache_seconds=86400" alt="Bayu613's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Bayu613&theme=highcontrast&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Bayu613&theme=highcontrast&radius=10" alt="Bayu613's Activity Graph" />
-</p>
+
 
 
 
