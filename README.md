@@ -51,8 +51,9 @@
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?Bayu613=torvalds&theme=tokyonight&timeZone=Asia/Jakarta" alt="Productive Time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bayu613&theme=tokyonight&timeZone=Asia/Jakarta" alt="Productive Time" />
 </div>
+
 <!-- <div align="center">
   <img src="https://raw.githubusercontent.com/bayu613/bayu613/main/stats.svg" width="100%" alt="Custom GitHub Stats" />
 </div> -->
